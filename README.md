@@ -61,40 +61,41 @@ La aplicación requiere un adaptador ELM327 compatible. Después de descargar el
 
 ## Screenshots
 
-| Functions | OBD data | Dashboard |
-| :--: | :--: | :--: |
-| ![Screenshot of functions](/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_02.png) | ![Screenshot of OBD data](/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_06.png)
+| Functions | OBD data |
+| :--: | :--: |
+| ![Screenshot of functions](/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_02.png) | ![Screenshot of OBD data](/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_06.png) |
+
 ## Contribute
-  * Report issues in the [issue tracker](https://github.com
+  * Report issues in the [issue tracker](https://github.com/dcg0/dc-elm-327/issues)
   * Create a [Pull Request](https://docs.github.com/en/pull-requests)
-  * Test the app with different devices, alpha & beta releases are posted in the Telegram [AndrOBD release channel]
-  * Contribute to development of plugin extensions: [repository](https://github.com
+  * Test the app with different devices; alpha and beta releases are posted in the Telegram [AndrOBD release channel](https://t.me/AndrOBD_dev)
+  * Contribute to development of plugin extensions in the project.
   * Discuss the project in the [Telegram](https://t.me/joinchat/G60ltQv5CCEQ94BZ5yWQbg) or [Matrix](https://matrix.to/#/#AndrOBD:matrix.org) chat rooms
-  * Translate this app into more languages on [Weblate](https://hosted.web or have a look at [Language translation](https://github.com section in the Wiki for more info.
+  * Translate this app into more languages on [Weblate](https://hosted.weblate.org/projects/androbd/), or see the [language translation section in the wiki](https://github.com/dcg0/dc-elm-327/wiki).
 
 <details>
   <summary>Expand translation status</summary>
 
 #### App dialogs:
 
-[![App strings]
+[![App strings](https://hosted.weblate.org/widgets/androbd/-/strings/multi-auto.svg)](https://hosted.weblate.org/projects/androbd/strings/)
 
 #### OBD data descriptions:
 
-[![OBD data descriptions](https://hosted.weblate.org/widgets/androbd/-/obd-data-descriptions/multi-auto.svg)](https://hosted.web
+[![OBD data descriptions](https://hosted.weblate.org/widgets/androbd/-/obd-data-descriptions/multi-auto.svg)](https://hosted.weblate.org/projects/androbd/obd-data-descriptions/)
 
 #### Fault codes:
 
-[![Fault codes](https://hosted.weblate.org
+[![Fault codes](https://hosted.weblate.org/widgets/androbd/-/fault-codes/multi-auto.svg)](https://hosted.weblate.org/projects/androbd/fault-codes/)
 
 #### Plugin framework:
 
-[![Plugin framework](https://hosted.weblate.org
+[![Plugin framework](https://hosted.weblate.org/widgets/androbd/-/androbd-plugin-framework/multi-auto.svg)](https://hosted.weblate.org/projects/androbd/androbd-plugin-framework/)
 
 </details>
  
 #### ⚠️ Design request ⚠️
-* \DC laboratory is looking for help with designing and implementing of a new modern GUI ([#104](https://github.com/Android/issues/104), [#126](https://github.com/Android/issues/126)), *Java & Kotlin [can be used](https://github.com/Android/wiki/Frequently-asked-questions#what-programming-languages-can-be-used-for-contributions)*. Contributers will be credited/linked in the Readme.
+* DC Laboratory is looking for help designing and implementing a modern GUI. Java and Kotlin can be used; contributors will be credited in the README.
 
 ## Support by donating
 
@@ -110,6 +111,6 @@ DC laboratorio
 DC
 ## Autoría y descarga
 
-**Autor:** [DC Laboratory](https://dcg0.github.io/DC-laboratory/)
+**Autor:** DC Laboratory
 
-[Descargar DC-ELM327 v3.0.3 — APK firmado](https://github.com/dcg0/dc-elm-327/releases/download/v3.0.3/DC-ELM327-v3.0.3-release.apk)
+[Descargar DC-ELM327 v3.0.4 — APK firmado](https://github.com/dcg0/dc-elm-327/releases/download/v3.0.4/DC-ELM327-v3.0.4-release.apk)
