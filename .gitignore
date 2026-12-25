@@ -10,6 +10,24 @@
 *~
 local.properties
 
+# Portable DC-LAB hygiene rules (kept compatible with this Android project).
+**/node_modules
+.pnpm-store/
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+logs
+*.log
+tmp/
+temp/
+coverage/
+*.lcov
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
 # Signing material and local secrets must never be committed.
 *.jks
 *.keystore

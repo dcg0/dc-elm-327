@@ -15,6 +15,8 @@ Aplicación Android para diagnóstico vehicular mediante adaptadores ELM327. Per
 [![Telegram](https://img.shields.io/badge/chat-Telegram-blue)](https://t.me/AndrOBD_dev)
 [![Matrix](https://img.shields.io/badge/chat-Matrix-000000)](https://matrix.to/#/#AndrOBD:matrix.org)
 
+La higiene del repositorio sigue los patrones portables del `.gitignore` universal de `dcg0/DC-LAB`, conservando las excepciones específicas de este proyecto.
+
 ## Descarga
 
 [**Descargar DC-ELM327 v3.0.4 — APK firmado**](https://github.com/dcg0/dc-elm-327/releases/download/v3.0.4/DC-ELM327-v3.0.4-release.apk) · [Verificar SHA-256](https://github.com/dcg0/dc-elm-327/releases/download/v3.0.4/DC-ELM327-v3.0.4-release.apk.sha256)
