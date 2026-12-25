@@ -1661,6 +1661,16 @@ public class MainActivity extends PluginManager
     }
 
     /**
+     * OnClick handler - Open embedded OBD-II technical faults manual (PDF)
+     *
+     * @param view view source of click event
+     */
+    public void openFallasObd2Manual(View view)
+    {
+        startActivity(new Intent(this, ObdManualActivity.class));
+    }
+
+    /**
      * Unhide action bar
      */
     private void unHideActionBar()
