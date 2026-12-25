@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_open_external_pdf"
+        android:title="Abrir PDF"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_share_pdf"
+        android:title="Compartir PDF"
+        app:showAsAction="never" />
+
+</menu>
