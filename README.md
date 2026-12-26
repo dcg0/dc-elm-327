@@ -8,7 +8,7 @@ Aplicación Android para diagnóstico vehicular mediante adaptadores ELM327. Per
 
 ![Build Release APK](https://github.com/dcg0/dc-elm-327/actions/workflows/build-apk.yml/badge.svg)
 [![CodeQL](https://github.com/dcg0/dc-elm-327/actions/workflows/codeql.yml/badge.svg)](https://github.com/dcg0/dc-elm-327/actions/workflows/codeql.yml) [![Política de seguridad](https://img.shields.io/badge/Seguridad-SECURITY.md-157a53?logo=github)](SECURITY.md)
-[![Última versión](https://img.shields.io/github/v/release/dcg0/dc-elm-327?sort=semver&label=release)](https://github.com/dcg0/dc-elm-327/releases)
+[![Última versión](https://img.shields.io/github/v/release/dcg0/dc-elm-327)](https://github.com/dcg0/dc-elm-327/releases)
 [![Issues](https://img.shields.io/github/issues/dcg0/dc-elm-327?color=red)](https://github.com/dcg0/dc-elm-327/issues)
 [![Licencia](https://img.shields.io/github/license/dcg0/dc-elm-327?color=lightgrey)](https://github.com/dcg0/dc-elm-327/blob/main/LICENSE)
 [![Descargas](https://img.shields.io/github/downloads/dcg0/dc-elm-327/total?color=blue)](https://github.com/dcg0/dc-elm-327/releases)
