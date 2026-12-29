@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DC-ELM327 — DC Laboratory</title>
+<meta name="description" content="Aplicación Android para diagnóstico vehicular mediante adaptadores ELM327. Bluetooth, USB o Wi-Fi.">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #0f1419; color: #e6edf3; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+  .logo { display: block; margin: 8px auto 16px; max-width: 242px; width: 60%; height: auto; }
+  h1 { text-align: center; margin: 0 0 8px; font-size: 2rem; }
+  .autor { text-align: center; color: #9aa7b4; margin: 0 0 24px; }
+  p { margin: 0 0 16px; }
+  h2 { margin: 32px 0 10px; font-size: 1.25rem; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  .descargas a.descarga { display: block; background: #157a53; color: #fff; text-align: center; text-decoration: none; font-weight: 600; padding: 14px 18px; border-radius: 10px; margin: 0 0 12px; }
+  .descargas a.secundario { display: inline-block; color: #58a6ff; margin: 0 14px 8px 0; }
+  code { background: #1c2530; padding: 2px 6px; border-radius: 6px; word-break: break-all; }
+  .nota { color: #9aa7b4; font-size: 0.95rem; }
+  footer { margin-top: 40px; color: #9aa7b4; font-size: 0.9rem; }
+  footer a { color: #58a6ff; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo/dc-elm327.png" alt="DC-ELM327">
+  <h1>DC-ELM327</h1>
+  <p class="autor">Autor: DC Laboratory</p>
+
+  <p>Aplicación Android para diagnóstico vehicular mediante adaptadores ELM327. Permite conectarse por <strong>Bluetooth, USB o Wi-Fi</strong>, leer y borrar códigos de falla, consultar datos en vivo, visualizar gráficas y revisar información del vehículo desde el teléfono.</p>
+
+  <h2>Descarga</h2>
+  <div class="descargas">
+    <a class="descarga" href="https://github.com/dcg0/dc-elm-327/releases/download/v3.0.4/DC-ELM327-v3.0.4-release.apk">Descargar DC-ELM327 v3.0.4 — APK firmado</a>
+    <a class="secundario" href="https://github.com/dcg0/dc-elm-327/releases/download/ultima/DC-ESCANER.apk">Descargar DC-ESCANER (última)</a>
+    <a class="secundario" href="https://github.com/dcg0/dc-elm-327/releases/download/ultima/Manual_tecnico_OBDII_DC_Lab_con_QR.pdf">Manual técnico OBDII (PDF)</a>
+    <a class="secundario" href="https://github.com/dcg0/dc-elm-327/releases/download/v3.0.4/DC-ELM327-v3.0.4-release.apk.sha256">Verificar SHA-256</a>
+  </div>
+  <p class="nota">La aplicación requiere un adaptador ELM327 compatible. Después de descargar el APK, habilita la instalación desde esta fuente en Android si el sistema lo solicita.</p>
+
+  <h2>Verificación de seguridad</h2>
+  <ul>
+    <li><strong>SHA-256 de la APK publicada:</strong> <code>336d7a9adadfd3bc05c1d8a654e7a6c3fb1980a8cd360ea23bfd19e29bbfdb11</code></li>
+    <li>La APK fue compilada como <strong>Release</strong>, sin minificación R8 para mejorar la compatibilidad de arranque, firmada con la clave de producción y verificada con Android Signature Scheme v1, v2 y v3.</li>
+    <li>La APK publicada y la compilada localmente tienen el mismo SHA-256.</li>
+    <li>La clave de firma de release se mantiene únicamente en secretos protegidos de GitHub Actions; no forma parte del repositorio. Consulta <a href="https://github.com/dcg0/dc-elm-327/blob/main/SECURITY.md">SECURITY.md</a> para reportar vulnerabilidades.</li>
+    <li>La aplicación requiere Android 6.0 (API 23) o posterior.</li>
+  </ul>
+
+  <h2>Tipos de conexión</h2>
+  <ul>
+    <li>Bluetooth</li>
+    <li>USB</li>
+    <li>Wi-Fi</li>
+  </ul>
+
+  <h2>Funcionalidades</h2>
+  <ul>
+    <li>Leer códigos de falla</li>
+    <li>Borrar códigos de falla</li>
+    <li>Leer y grabar datos en vivo</li>
+    <li>Leer datos de freeze frame</li>
+    <li>Leer información del vehículo</li>
+    <li>Vista día/noche, gráficas de datos, dashboard y head-up display</li>
+    <li>Guardar y cargar datos grabados para análisis</li>
+  </ul>
+
+  <footer>
+    <p>Proyecto en <a href="https://github.com/dcg0/dc-elm-327">github.com/dcg0/dc-elm-327</a> · <a href="https://github.com/dcg0/dc-elm-327/issues">Reportar un problema</a></p>
+  </footer>
+</main>
+</body>
+</html>
