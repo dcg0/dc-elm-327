@@ -1,6 +1,29 @@
 version: 2
 updates:
   - package-ecosystem: "gradle"
+    directory: "/androbd"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    ignore:
+      - dependency-name: "androidx.core:core"
+        versions: [">= 1.20.0"]
+  - package-ecosystem: "gradle"
+    directory: "/library"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "gradle"
     directory: "/"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 5
+    exclude-paths:
+      - "androbd/**"
+      - "library/**"
+      - "plugin/**"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
